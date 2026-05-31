@@ -1,0 +1,350 @@
+:root {
+    --bg: #0b0f0d;
+    --panel: #151a17;
+    --panel-strong: #1d2420;
+    --border: rgba(247, 242, 234, 0.12);
+    --text: #f7f2ea;
+    --muted: #a8b3aa;
+    --teal: #2dd4bf;
+    --green: #84cc16;
+    --orange: #f97316;
+    --rose: #fb7185;
+    --yellow: #facc15;
+    --coral: #ff8a65;
+}
+
+.stApp {
+    background:
+        linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+        linear-gradient(180deg, rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+        linear-gradient(135deg, #0b0f0d 0%, #131a17 46%, #0d1117 100%);
+    background-size: 48px 48px, 48px 48px, auto;
+    color: var(--text);
+}
+
+html,
+body,
+[class*="css"] {
+    font-family: Manrope, Segoe UI, Arial, sans-serif;
+}
+
+section[data-testid="stSidebar"] {
+    background: #101511;
+    border-right: 1px solid var(--border);
+}
+
+section[data-testid="stSidebar"] * {
+    color: var(--text);
+}
+
+.block-container {
+    padding-top: 1.4rem;
+    padding-bottom: 3rem;
+    max-width: 1480px;
+}
+
+.sidebar-brand {
+    padding: 1rem 0 1.2rem;
+}
+
+.sidebar-brand h2 {
+    margin: 0;
+    font-size: 1.55rem;
+    font-weight: 900;
+    letter-spacing: 0;
+}
+
+.sidebar-brand p,
+.command-center span,
+.metric-card p,
+.metric-card span,
+.progress-copy span,
+.profile-chip small,
+.profile-chip span,
+.insight-card p,
+.insight-card span,
+.milestone-widget p,
+.milestone-widget span {
+    color: var(--muted);
+}
+
+.command-center {
+    display: grid;
+    grid-template-columns: 1fr minmax(220px, 310px);
+    align-items: stretch;
+    gap: 1rem;
+    margin-bottom: 1.1rem;
+    padding: 1rem;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background: linear-gradient(135deg, rgba(29, 36, 32, 0.95), rgba(18, 23, 25, 0.94));
+    box-shadow: 0 22px 60px rgba(0, 0, 0, 0.26);
+}
+
+.hero-copy {
+    padding: 1rem 0.8rem;
+}
+
+.command-center h1 {
+    max-width: 760px;
+    margin: 0.2rem 0 0.5rem;
+    font-size: clamp(2.1rem, 4.6vw, 4.8rem);
+    line-height: 0.98;
+    letter-spacing: 0;
+}
+
+.eyebrow {
+    margin: 0;
+    color: var(--teal);
+    font-size: 0.78rem;
+    font-weight: 900;
+    text-transform: uppercase;
+}
+
+.profile-chip {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 176px;
+    padding: 1.1rem;
+    border: 1px solid rgba(45, 212, 191, 0.28);
+    border-radius: 8px;
+    background: #101816;
+}
+
+.profile-chip strong {
+    color: var(--text);
+    font-size: clamp(2rem, 4vw, 3.2rem);
+    line-height: 1;
+}
+
+.metric-card,
+.panel,
+.insight-card,
+.milestone-widget {
+    min-height: 138px;
+    padding: 1.05rem;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background: rgba(21, 26, 23, 0.88);
+    box-shadow: 0 14px 34px rgba(0, 0, 0, 0.2);
+}
+
+.metric-card {
+    position: relative;
+    overflow: hidden;
+}
+
+.metric-card::before {
+    content: "";
+    position: absolute;
+    inset: 1rem auto 1rem 0;
+    width: 4px;
+    background: var(--teal);
+}
+
+.metric-teal::before { background: var(--teal); }
+.metric-green::before { background: var(--green); }
+.metric-orange::before { background: var(--orange); }
+.metric-rose::before { background: var(--rose); }
+.metric-yellow::before { background: var(--yellow); }
+.metric-coral::before { background: var(--coral); }
+
+.metric-card p {
+    margin: 0 0 0.65rem;
+    font-size: 0.78rem;
+    font-weight: 900;
+    text-transform: uppercase;
+}
+
+.metric-card h3 {
+    margin: 0;
+    color: var(--text);
+    font-size: clamp(1.45rem, 2.4vw, 2.15rem);
+    line-height: 1.1;
+    letter-spacing: 0;
+}
+
+.metric-card span {
+    display: block;
+    margin-top: 0.65rem;
+    font-size: 0.84rem;
+}
+
+.panel {
+    min-height: 365px;
+}
+
+.compact-panel {
+    min-height: 360px;
+}
+
+.panel h2 {
+    margin: 0 0 1rem;
+    font-size: 1.1rem;
+}
+
+.progress-row {
+    display: grid;
+    grid-template-columns: minmax(120px, 170px) 1fr 70px;
+    align-items: center;
+    gap: 1rem;
+    padding: 0.95rem 0;
+    border-bottom: 1px solid var(--border);
+}
+
+.progress-row:last-child {
+    border-bottom: 0;
+}
+
+.progress-copy {
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+}
+
+.progress-track {
+    height: 0.72rem;
+    overflow: hidden;
+    border-radius: 4px;
+    background: #29312d;
+}
+
+.progress-fill {
+    height: 100%;
+    min-width: 0.35rem;
+    border-radius: 4px;
+}
+
+.fill-teal { background: var(--teal); }
+.fill-orange { background: var(--orange); }
+.fill-rose { background: var(--rose); }
+
+.insight-card {
+    position: relative;
+    min-height: 150px;
+}
+
+.insight-dot {
+    width: 0.68rem;
+    height: 0.68rem;
+    margin-bottom: 1.1rem;
+    border-radius: 999px;
+    background: var(--teal);
+}
+
+.insight-coral .insight-dot { background: var(--coral); }
+.insight-yellow .insight-dot { background: var(--yellow); }
+
+.insight-card p {
+    margin: 0 0 0.4rem;
+    font-size: 0.76rem;
+    font-weight: 900;
+    text-transform: uppercase;
+}
+
+.insight-card strong {
+    display: block;
+    color: var(--text);
+    font-size: 1.55rem;
+    line-height: 1.12;
+}
+
+.insight-card span {
+    display: block;
+    margin-top: 0.55rem;
+    font-size: 0.88rem;
+}
+
+.milestone-widget {
+    display: grid;
+    grid-template-columns: minmax(170px, 230px) 1fr 70px;
+    align-items: center;
+    gap: 1rem;
+    min-height: auto;
+    margin: 1rem 0;
+}
+
+.milestone-widget p {
+    margin: 0 0 0.2rem;
+    font-size: 0.76rem;
+    font-weight: 900;
+    text-transform: uppercase;
+}
+
+.milestone-widget strong {
+    font-size: 1.2rem;
+}
+
+.milestone-track {
+    height: 0.9rem;
+    overflow: hidden;
+    border-radius: 4px;
+    background: #28312d;
+}
+
+.milestone-track div {
+    height: 100%;
+    border-radius: 4px;
+    background: linear-gradient(90deg, var(--teal), var(--yellow), var(--coral));
+}
+
+.empty-state {
+    display: flex;
+    min-height: 58vh;
+    flex-direction: column;
+    justify-content: center;
+    padding: 2rem;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background: rgba(21, 26, 23, 0.86);
+}
+
+.empty-state h2 {
+    margin: 0 0 0.6rem;
+    font-size: clamp(2rem, 5vw, 3.4rem);
+}
+
+.empty-state p {
+    max-width: 650px;
+    color: var(--muted);
+    font-size: 1.05rem;
+}
+
+div[data-testid="stPlotlyChart"] {
+    padding: 0.6rem;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background: rgba(21, 26, 23, 0.78);
+}
+
+.stButton > button {
+    border: 0;
+    border-radius: 8px;
+    background: linear-gradient(135deg, #2dd4bf, #facc15);
+    color: #101511;
+    font-weight: 900;
+}
+
+.stTextInput input {
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background: #151a17;
+    color: var(--text);
+}
+
+@media (max-width: 900px) {
+    .command-center,
+    .milestone-widget {
+        grid-template-columns: 1fr;
+    }
+
+    .progress-row {
+        grid-template-columns: 1fr;
+        gap: 0.5rem;
+    }
+
+    .progress-row b {
+        text-align: right;
+    }
+}
